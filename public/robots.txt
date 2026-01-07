@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resumemaker.codeclover.studio/sitemap.xml
